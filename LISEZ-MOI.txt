@@ -1,0 +1,48 @@
+PORTFOLIO UGC — ELO
+
+Export de la version publiée le 8 octobre 2026, avec la nouvelle présentation
+« Moi, c’est Elo ! » et le contact Elonutryagent@gmail.com.
+
+CONTENU
+
+index.html : page complète, textes, catégories et coordonnées.
+style.css : mise en page, couleurs, typographies et adaptation mobile.
+app.js : sommaire, filtres et lecteurs vidéo.
+images/ : 12 photos, 21 miniatures vidéo, 2 textures et le logo Noma.
+videos/ : les 21 vidéos, dont les 8 épisodes Glow Up intégrés au portfolio.
+fonts/ : les 3 polices auto-hébergées.
+licenses/ : les licences des polices fournies.
+content-manifest.json : correspondance des contenus et des fichiers.
+
+OUVRIR LE SITE
+
+1. Extraire l’archive ZIP entièrement.
+2. Garder index.html, style.css, app.js et les dossiers au même niveau.
+3. Ouvrir index.html dans un navigateur.
+
+L’aperçu de fichiers d’un téléphone ne permet pas toujours de lire les vidéos.
+Pour consulter et partager le portfolio sur mobile, utiliser une version
+hébergée ou ouvrir le dossier avec un serveur web local.
+
+PUBLIER OU TRANSMETTRE À UN DÉVELOPPEUR
+
+Ce site est en HTML, CSS et JavaScript : aucune compilation n’est nécessaire.
+Le dossier est prêt à être déposé chez un hébergeur de sites statiques.
+index.html doit se trouver à la racine du dossier publié. Les dossiers images,
+videos et fonts doivent être envoyés avec les fichiers de code.
+Tous les médias sont inclus et les chemins sont relatifs.
+
+MODIFIER
+
+Les textes et le contact se modifient dans index.html.
+Pour changer une photo ou une vidéo, conserver son nom de fichier, ou mettre
+à jour le chemin correspondant dans index.html et son bloc video-data.
+La présentation et les couleurs se modifient dans style.css.
+
+TYPOGRAPHIES
+
+Open Sans et Pinyon Script sont incluses avec leur licence.
+Le fichier Bootzy TM Regular n’a pas été fourni : la feuille de style utilise
+Bootzy si elle est installée sur l’appareil et, sinon, DM Sans, incluse ici.
+Pour afficher Bootzy partout, ajouter sa webfont autorisée dans fonts/ puis
+adapter la règle @font-face dans style.css.

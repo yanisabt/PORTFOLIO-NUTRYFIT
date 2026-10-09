@@ -1,0 +1,281 @@
+{
+  "videos": [
+    {
+      "id": "02",
+      "filename": "copy_8538C999-014B-4355-ADF1-93E56BD16CA5.mp4",
+      "duration": 58.6,
+      "category": "beauté & skincare",
+      "brand": "Yepoda",
+      "title": "Une routine, du début à la fin",
+      "format": "Routine skincare",
+      "video": "videos/video-02.mp4",
+      "poster": "images/poster-02.jpg"
+    },
+    {
+      "id": "09",
+      "filename": "copy_28BBE579-A33C-4F39-B407-0C6E5055C6A1.mp4",
+      "duration": 49.0,
+      "category": "beauté & skincare",
+      "brand": "Yepoda",
+      "title": "The Porefect Pads",
+      "format": "Démonstration produit",
+      "video": "videos/video-09.mp4",
+      "poster": "images/poster-09.jpg"
+    },
+    {
+      "id": "06",
+      "filename": "copy_92092DEC-C652-4E22-9D61-F31437806BBE.mp4",
+      "duration": 17.466667,
+      "category": "cheveux",
+      "brand": "Dyson",
+      "title": "Le crash test",
+      "format": "Test produit",
+      "video": "videos/video-06.mp4",
+      "poster": "images/poster-06.jpg"
+    },
+    {
+      "id": "07",
+      "filename": "copy_C882FE5C-7F60-4D10-8364-2EE1C02E2324.mp4",
+      "duration": 34.1,
+      "category": "cheveux",
+      "brand": "Dyson",
+      "title": "Une coiffure, étape par étape",
+      "format": "Tutoriel",
+      "video": "videos/video-07.mp4",
+      "poster": "images/poster-07.jpg"
+    },
+    {
+      "id": "01",
+      "filename": "copy_F9322511-E825-438C-8535-7C665DB4BA4F.mp4",
+      "duration": 52.066667,
+      "category": "sport & bien-être",
+      "brand": "Celsius",
+      "title": "Dans ma routine sport",
+      "format": "Routine sportive",
+      "video": "videos/video-01.mp4",
+      "poster": "images/poster-01.jpg"
+    },
+    {
+      "id": "03",
+      "filename": "copy_53205305-CABB-4AF5-ADE3-BF91EB4168D7.mp4",
+      "duration": 60.7,
+      "category": "sport & bien-être",
+      "brand": "Shokz",
+      "title": "Le son de mon quotidien",
+      "format": "Mise en situation",
+      "video": "videos/video-03.mp4",
+      "poster": "images/poster-03.jpg"
+    },
+    {
+      "id": "10",
+      "filename": "copy_805F9C12-0804-4E31-AD10-342F2D85A23E.mp4",
+      "duration": 72.266667,
+      "category": "sport & bien-être",
+      "brand": "Sova",
+      "title": "Ma routine bien-être",
+      "format": "Face caméra",
+      "video": "videos/video-10.mp4",
+      "poster": "images/poster-10.jpg"
+    },
+    {
+      "id": "11",
+      "filename": "copy_C571AD03-D6F7-456B-B0F1-B8EEBF32CC62.mp4",
+      "duration": 10.033333,
+      "category": "sport & bien-être",
+      "brand": "TEVEO",
+      "title": "Un look, puis un autre",
+      "format": "Transitions tenues",
+      "video": "videos/video-11.mp4",
+      "poster": "images/poster-11.jpg"
+    },
+    {
+      "id": "04",
+      "filename": "copy_243F5168-2D39-45D5-A567-B92B60C7CB50.mp4",
+      "duration": 84.866667,
+      "category": "food & nutrition",
+      "brand": "Une journée dans mon assiette",
+      "title": "Les petits moments food",
+      "format": "Vlog nutrition",
+      "video": "videos/video-04.mp4",
+      "poster": "images/poster-04.jpg"
+    },
+    {
+      "id": "08",
+      "filename": "2524b384d3df41618d2a2401208918f2.mp4",
+      "duration": 8.936667,
+      "category": "food & nutrition",
+      "brand": "Noka",
+      "title": "Matcha time",
+      "format": "Recette express",
+      "video": "videos/video-08.mp4",
+      "poster": "images/poster-08.jpg"
+    },
+    {
+      "id": "05",
+      "filename": "copy_93F72B61-D30D-4CF2-AF44-26171E5FA920.mp4",
+      "duration": 52.466667,
+      "category": "lifestyle & événements",
+      "brand": "Offka",
+      "title": "Une journée à l’événement",
+      "format": "Vlog événement",
+      "video": "videos/video-05.mp4",
+      "poster": "images/poster-05.jpg"
+    },
+    {
+      "id": "12",
+      "filename": "0420-copie(3)(1).mp4",
+      "duration": 17.8,
+      "category": "noma",
+      "brand": "Noma",
+      "title": "Daily menu",
+      "format": "Food & lifestyle",
+      "video": "videos/video-12.mp4",
+      "poster": "images/poster-12.jpg"
+    },
+    {
+      "id": "13",
+      "filename": "0404 (1)(1)(1).mp4",
+      "duration": 20.766667,
+      "category": "noma",
+      "brand": "Noma",
+      "title": "Le teaser",
+      "format": "Lancement",
+      "video": "videos/video-13.mp4",
+      "poster": "images/poster-13.jpg"
+    },
+    {
+      "id": "14",
+      "filename": "0823.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Le début de la série",
+      "video": "videos/video-14.mp4",
+      "poster": "images/poster-14.jpg"
+    },
+    {
+      "id": "15",
+      "filename": "2. AMITIÉS.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Se faire des amies à 25 ans",
+      "video": "videos/video-15.mp4",
+      "poster": "images/poster-15.jpg"
+    },
+    {
+      "id": "17",
+      "filename": "ÉLODIE - EPS 2.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "L’acné et la confiance en soi",
+      "video": "videos/video-17.mp4",
+      "poster": "images/poster-17.jpg"
+    },
+    {
+      "id": "20",
+      "filename": "6. CAP DES 25(1).mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Le cap des 25 ans",
+      "video": "videos/video-20.mp4",
+      "poster": "images/poster-20.jpg"
+    },
+    {
+      "id": "18",
+      "filename": "7. NO SCROLL.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "24 h sans scroller",
+      "video": "videos/video-18.mp4",
+      "poster": "images/poster-18.jpg"
+    },
+    {
+      "id": "21",
+      "filename": "9. MON ME CONTROLE MA JOURNÉE.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Une journée tirée au sort",
+      "video": "videos/video-21.mp4",
+      "poster": "images/poster-21.jpg"
+    },
+    {
+      "id": "19",
+      "filename": "11. VOEUX.mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Mon vision board",
+      "video": "videos/video-19.mp4",
+      "poster": "images/poster-19.jpg"
+    },
+    {
+      "id": "16",
+      "filename": "11. DRAINAGE(1).mp4",
+      "category": "série Glow Up",
+      "brand": "Série Glow Up",
+      "title": "Je teste le drainage du visage",
+      "video": "videos/video-16.mp4",
+      "poster": "images/poster-16.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "file": "images/aps00889.jpg",
+      "alt": "Élodie allongée sur un canapé clair"
+    },
+    {
+      "file": "images/aps00781.jpg",
+      "alt": "Portrait d’Élodie debout dans une pièce lumineuse"
+    },
+    {
+      "file": "images/aps00865.jpg",
+      "alt": "Élodie souriante, assise sur un canapé"
+    },
+    {
+      "file": "images/aps00853.jpg",
+      "alt": "Portrait d’Élodie dans une tenue de sport pastel"
+    },
+    {
+      "file": "images/aps00857.jpg",
+      "alt": "Élodie lors d’une séance photo lifestyle"
+    },
+    {
+      "file": "images/aps00886.jpg",
+      "alt": "Élodie souriante dans un intérieur aux tons naturels"
+    },
+    {
+      "file": "images/lifestyle-cafe.jpg",
+      "alt": "Élodie pendant une pause au café"
+    },
+    {
+      "file": "images/sport-cote-azur.jpg",
+      "alt": "Élodie en tenue de sport sur la Côte d’Azur"
+    },
+    {
+      "file": "images/sport-piste-assise.jpg",
+      "alt": "Sur la piste, en tenue rose et blanche"
+    },
+    {
+      "file": "images/skincare-respire.jpg",
+      "alt": "Sérum Respire dans ma routine skincare"
+    },
+    {
+      "file": "images/beaute-bain.jpg",
+      "alt": "Un moment pour soi dans un bain moussant"
+    },
+    {
+      "file": "images/sport-piste-portrait.jpg",
+      "alt": "Portrait sportif sur la piste"
+    }
+  ],
+  "font": {
+    "headings": "Bootzy TM Regular locale si disponible ; repli temporaire DM Sans ExtraBlack auto-hébergé",
+    "body": "Open Sans Light 300 — auto-hébergée",
+    "accents": "Pinyon Script — calligraphie libre auto-hébergée pour les titres féminins"
+  },
+  "duplicate_uploads": [
+    {
+      "filename": "6. CAP DES 25.mp4",
+      "represented_by": "20",
+      "note": "Même épisode et même durée ; la version (1) est utilisée."
+    }
+  ]
+}
